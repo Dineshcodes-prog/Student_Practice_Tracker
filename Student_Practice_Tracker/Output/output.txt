@@ -1,0 +1,107 @@
+============================================
+         STUDENT PRACTICE TRACKER          
+============================================
+Enter the Student Name: 
+Dinesh
+Enter the Course Name: 
+java
+Enter the Completed Topics: 
+12
+Enter the Questions Solved: 
+33
+
+============================================
+                   MENU                     
+============================================
+
+1.view Student Details
+2.view Progress
+3.Add Completed Topics
+4.Add Solved Questions
+5.Exit
+
+Enter the Choice: 
+2
+Completed Topics: 12
+Questions Solved: 33
+
+============================================
+                   MENU                     
+============================================
+
+1.view Student Details
+2.view Progress
+3.Add Completed Topics
+4.Add Solved Questions
+5.Exit
+
+Enter the Choice: 
+1
+Student Name: Dinesh
+Course Name: java
+
+============================================
+                   MENU                     
+============================================
+
+1.view Student Details
+2.view Progress
+3.Add Completed Topics
+4.Add Solved Questions
+5.Exit
+
+Enter the Choice: 
+3
+How many new Topics did you Completed
+Enter the New Completed Topics: 
+11
+Topics Updated Successfully
+Total Completed Topics: 23
+
+============================================
+                   MENU                     
+============================================
+
+1.view Student Details
+2.view Progress
+3.Add Completed Topics
+4.Add Solved Questions
+5.Exit
+
+Enter the Choice: 
+4
+How many new Questions did you Solved
+Enter the New Completed Questions: 
+11
+Questions Updated Successfully
+Total Questions Solved: 44
+
+============================================
+                   MENU                     
+============================================
+
+1.view Student Details
+2.view Progress
+3.Add Completed Topics
+4.Add Solved Questions
+5.Exit
+
+Enter the Choice: 
+8
+Invalid Choice
+Please Select Choice Between 1 to 5
+
+============================================
+                   MENU                     
+============================================
+
+1.view Student Details
+2.view Progress
+3.Add Completed Topics
+4.Add Solved Questions
+5.Exit
+
+Enter the Choice: 
+5
+Thank You for using Student Practice Tracker.
+Keep Practicing!
